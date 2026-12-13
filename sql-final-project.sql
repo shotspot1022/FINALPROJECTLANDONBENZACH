@@ -1,5 +1,5 @@
 /*
-Team: LBZ
+Team: Bay Breeze
 Members: Landon, Zach, Ben
 Date: 2026-12-12
 Changes since M2:
@@ -8,9 +8,9 @@ Changes since M2:
 - Fixed broken R-0019 equipment value to P-02.
 */
 
-DROP DATABASE IF EXISTS lbz_rentals;
-CREATE DATABASE lbz_rentals;
-USE lbz_rentals;
+DROP DATABASE IF EXISTS Bay_Breeze_rentals;
+CREATE DATABASE Bay_Breeze_rentals;
+USE Bay_Breeze_rentals;
 
 CREATE TABLE Category (
     CategoryID VARCHAR(10) NOT NULL,
